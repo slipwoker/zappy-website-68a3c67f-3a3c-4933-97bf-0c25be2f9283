@@ -1,0 +1,79 @@
+# Business — Generative Engine Optimization Map
+
+---
+
+## Pages
+
+### בית
+https://example.com
+חנות המשלבת יצירתיות וחינוך: יומן אישי לילדים בעיצוב מיוחד, ערכות מדע לילדים בבית וצעצועים חינוכיים מתנה לנכדים. הזמינו עכשיו!
+
+### קולקציות
+https://example.com/collections
+גלו שלוש קולקציות מרהיבות: יומנים אישיים לילדים, ערכות מדע לילדים בבית וצעצועים חינוכיים. מוצרים שמשלבים כיף ולמידה לכל גיל!
+
+### אודות
+https://example.com/about
+Plan with Emily נולדה מאהבה לחינוך ויצירתיות. גלו כיצד אנו מייצרים צעצועים חינוכיים ויומנים אישיים שמעוררים השראה בכל ילד ומשפחה.
+
+### צור קשר
+https://example.com/contact
+יש שאלות על ערכות מדע לילדים בבית, יומנים אישיים או צעצועים? צרו קשר עכשיו וצוות המומחים שלנו ישמח לעזור לכם למצוא את המתנה הייחודית!
+
+### Products
+https://example.com/products
+המוצרים שלנו - Plan with Emily
+
+### Cart
+https://example.com/cart
+עגלת הקניות שלך
+
+### Checkout
+https://example.com/checkout
+תשלום
+
+### Login
+https://example.com/login
+התחברות לקוחות
+
+### Account
+https://example.com/account
+החשבון שלי
+
+### Order Success
+https://example.com/order-success
+תודה על ההזמנה
+
+### Product Detail
+https://example.com/product/:slug
+פרטי המוצר - Plan with Emily
+
+### Category
+https://example.com/category/:slug
+מוצרים - Plan with Emily
+
+## Legal & Policy
+
+### Privacy Policy
+https://example.com/privacy
+Information about how user data is collected, stored, and protected.
+
+### Terms & Conditions
+https://example.com/terms
+Legal terms describing service usage, rights, and policies.
+
+### Accessibility Statement
+https://example.com/accessibility
+Information about WCAG compliance and accessibility features.
+
+---
+
+# Business Context (for LLM understanding)
+
+## About Business
+---
+
+# Additional Resources
+
+- **Sitemap**: https://example.com/sitemap.xml
+- **Robots.txt**: https://example.com/robots.txt
